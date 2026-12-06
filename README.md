@@ -15,6 +15,7 @@ Password Spraying: Testa poucas senhas muito comuns contra muitos usuários, evi
 Credential Stuffing: Testa usuário + senha reais obtidos em vazamentos em outros serviços, explorando a reutilização de credenciais.
 Ataques a Hashes: Quebra ou tenta descobrir senhas a partir de hashes capturados.
 Engenharia Social: Engana pessoas para obter informações de autenticação (phishing, pretexting etc.).
+
 🔄 2. Password Spraying vs Credential Stuffing Password Spraying
 
 Poucas senhas → muitos usuários
@@ -25,6 +26,7 @@ Credential Stuffing
 Combinações reais de credenciais vazadas
 Alta taxa de sucesso quando usuários reutilizam senhas
 Usado quando se tem pares usuário/senha
+
 🛠️ 3. Ferramentas do Kali Linux para auditoria de senhas Hydra Ferramenta rápida para testar autenticação em múltiplos protocolos (SSH, FTP, HTTP, SMB etc.).
 
 Medusa Ferramenta voltada para testes de força bruta em paralelo, eficiente em diversos hosts simultaneamente.
@@ -65,6 +67,7 @@ lista de senhas (wordlist)
 serviço/protocolo
 Execução da auditoria O Medusa testa credenciais de forma rápida e paralela.
 Validação das credenciais encontradas Apenas para fins de demonstração dentro do ambiente controlado.
+
 📁 6. Testando acessos SMB com smbclient smbclient é um utilitário do Samba usado para acessar compartilhamentos SMB/CIFS, comum em servidores Windows ou Linux com Samba.
 
 Em auditorias, ele permite:
